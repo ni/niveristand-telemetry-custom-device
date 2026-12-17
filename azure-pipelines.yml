@@ -34,7 +34,9 @@ stages:
       releaseVersion: '27.0.0'
       buildOutputLocation: 'Built'
       archiveLocation: '\\nirvana\Measurements\VeriStandAddons\netcore\telemetry_custom_device'
-      repoName: 'niveristand-telemetry-custom-device'
+      repoName: 'telemetry_custom_device'
+      linuxExportFolders:
+        - 'Telemetry'
       createNetCoreRepo: false
 
       packages:
