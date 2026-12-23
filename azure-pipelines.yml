@@ -37,6 +37,8 @@ stages:
       repoName: 'telemetry_custom_device'
       linuxExportFolders:
         - 'Telemetry'
+      linuxExportXmlFiles:
+        'Telemetry': 'Custom Device Telemetry.xml'
       createNetCoreRepo: false
 
       packages:
