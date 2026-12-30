@@ -99,6 +99,12 @@
 					<Property Name="FPGAScanInterfaceMode">
 						<U16>0</U16>
 					</Property>
+					<Property Name="Username">
+						<String />
+					</Property>
+					<Property Name="Password">
+						<String />
+					</Property>
 				</Properties>
 				<Errors />
 				<Section Name="Hardware" TypeGUID="775504AB-1485-13A6-560018C1F4E3EEE1">
